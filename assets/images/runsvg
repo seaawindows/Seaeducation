@@ -1,0 +1,7 @@
+<!-- assets/images/profile-logo.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="45" fill="#00d4ff" opacity="0.2"/>
+    <path d="M50 30 L70 70 L30 70 Z" fill="none" stroke="#00d4ff" stroke-width="5"/>
+    <circle cx="50" cy="40" r="10" fill="#0099ff"/>
+    <text x="50" y="85" text-anchor="middle" fill="#0099ff" font-size="14" font-weight="bold">S</text>
+</svg>
